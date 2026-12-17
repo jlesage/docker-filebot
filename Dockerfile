@@ -9,8 +9,8 @@ ARG DOCKER_IMAGE_VERSION=
 
 # Define software versions.
 ARG FILEBOT_VERSION=5.3.0
-ARG MEDIAINFOLIB_VERSION=26.10
-ARG ZENLIB_VERSION=0.4.41
+ARG MEDIAINFOLIB_VERSION=26.12
+ARG ZENLIB_VERSION=0.4.42
 ARG UNRAR_VERSION=6.1.7
 
 # Define software download URLs.
@@ -80,7 +80,7 @@ RUN \
         # For chromaprint (fpcalc)
         chromaprint \
         # For libmediainfo.
-        tinyxml2 \
+        brotli-libs \
         # Used by Filebot as the open file window.
         zenity \
         && \

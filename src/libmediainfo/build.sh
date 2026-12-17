@@ -48,7 +48,7 @@ xx-apk --no-cache --no-scripts add \
     musl-dev \
     gcc \
     g++ \
-    tinyxml2-dev \
+    brotli-dev \
     zlib-dev \
 
 #
@@ -61,7 +61,6 @@ curl -# -L -f ${MEDIAINFOLIB_URL} | tar xz --strip 1 -C /tmp/MediaInfoLib
 rm -r \
     /tmp/MediaInfoLib/Project/MS* \
     /tmp/MediaInfoLib/Project/zlib \
-    /tmp/MediaInfoLib/Source/ThirdParty/tinyxml2 \
 
 log "Downloading ZenLib package..."
 mkdir /tmp/ZenLib
@@ -103,7 +102,6 @@ log "Configuring MediaInfoLib..."
         --prefix=/usr \
         --disable-static \
         --enable-shared \
-        --with-libtinyxml2 \
 )
 
 log "Compiling MediaInfoLib..."
