@@ -104,6 +104,10 @@ app:
           **NOTE**: Beta version may have bugs and stability issues. Use at your own
           risk.
   changelog:
+    - version: 26.12.2
+      date: 2026-12-18
+      changes:
+        - 'Updated MediaInfo to version 26.12.'
     - version: 26.12.1
       date: 2026-12-05
       changes:
