@@ -33,7 +33,7 @@ apk --no-cache add \
     patch \
     make
 
-apk --no-cache --no-scripts add \
+xx-apk --no-cache --no-scripts add \
     musl-dev \
     gcc \
     g++
